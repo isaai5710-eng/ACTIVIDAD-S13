@@ -1,0 +1,18 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    background-color: #2196F3;
+    padding: 20px;
+}
+
+.grid-container > div {
+    background-color: #BFE4FF;
+    border: 8px solid #2196F3;
+    text-align: center;
+    padding: 40px 0;
+    font-size: 40px;
+}
+.item1 {
+    grid-column: span 4;
+}

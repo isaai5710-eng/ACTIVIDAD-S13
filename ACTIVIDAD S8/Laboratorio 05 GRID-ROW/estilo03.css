@@ -1,0 +1,26 @@
+.grid-container {
+    display: grid;
+
+    /* 6 columnas iguales */
+    grid-template-columns: repeat(6, 1fr);
+
+    /* 3 filas */
+    grid-template-rows: repeat(3, 1fr);
+
+    gap: 10px;
+    background-color: #2196F3;
+    padding: 10px;
+}
+
+/* Estilo general de los cuadros */
+.grid-container > div {
+    background-color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 30px;
+}
+
+/* Cuadro 1 ocupando las 3 filas */
+.item1 {
+    grid-row: 1 / 4; /* De fila 1 a fila 3 */
+}
